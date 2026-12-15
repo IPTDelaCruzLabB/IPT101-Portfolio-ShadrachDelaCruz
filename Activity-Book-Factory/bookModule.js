@@ -28,10 +28,8 @@ const book3 = {
     }
 };
 
-// Function
 function formatBook(book, status) {
     return `Book: ${book.title} | Author: ${book.author} | Year: ${book.year} | Status: ${status}`;
 }
 
-// Export books and function
 export { book1, book2, book3, formatBook };
